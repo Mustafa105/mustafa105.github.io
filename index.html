@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mustafa Elfawal · Data Analyst, Milan</title>
+<meta name="description" content="Data Analyst in Milan: SQL, Power BI, Excel and R. Portfolio of data-quality, KPI reporting and analysis projects.">
+<style>
+  :root {
+    --ink: #191919; --muted: #5f6368; --line: #e6e6e6; --bg: #ffffff; --soft: #f6f8fb;
+    --accent: #1f5fae; --accent-soft: #eaf2fc;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+         color: var(--ink); background: var(--bg); line-height: 1.55; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 72px 0 40px; border-bottom: 1px solid var(--line); }
+  .eyebrow { color: var(--accent); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; font-size: 13px; }
+  h1 { font-size: 40px; line-height: 1.15; margin: 8px 0 12px; }
+  .lead { font-size: 18px; color: var(--muted); max-width: 720px; margin: 0 0 20px; }
+  .links a { display: inline-block; margin: 0 10px 10px 0; padding: 9px 16px; border-radius: 8px;
+             text-decoration: none; font-weight: 600; font-size: 15px; border: 1px solid var(--line); color: var(--ink); }
+  .links a.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 28px; }
+  .fact { background: var(--soft); border-radius: 10px; padding: 14px 16px; }
+  .fact b { display: block; font-size: 15px; }
+  .fact span { color: var(--muted); font-size: 14px; }
+  section { padding: 48px 0; }
+  h2 { font-size: 26px; margin: 0 0 6px; }
+  .sub { color: var(--muted); margin: 0 0 28px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+  .card { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; background: #fff; }
+  .card img { width: 100%; height: 230px; object-fit: cover; object-position: top left; border-bottom: 1px solid var(--line); background: #fff; }
+  .card .body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
+  .card h3 { margin: 0 0 6px; font-size: 19px; }
+  .card p { margin: 0 0 12px; color: #333; font-size: 15px; }
+  .result { background: var(--accent-soft); border-radius: 8px; padding: 8px 12px; font-size: 14px; margin-bottom: 14px; }
+  .tags { margin-top: auto; display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-size: 12px; padding: 3px 9px; border-radius: 999px; background: var(--soft); color: var(--muted); border: 1px solid var(--line); }
+  .card a.repo { margin-top: 14px; font-weight: 600; color: var(--accent); text-decoration: none; font-size: 15px; }
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; }
+  ul.clean { padding-left: 18px; margin: 0; }
+  ul.clean li { margin-bottom: 6px; }
+  .role { margin-bottom: 18px; }
+  .role b { display: block; }
+  .role span { color: var(--muted); font-size: 14px; }
+  .note { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 24px; padding-bottom: 48px; }
+  @media (max-width: 600px) { h1 { font-size: 31px; } header { padding-top: 48px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Data Analyst · Milan, Italy</div>
+    <h1>Mustafa Elfawal</h1>
+    <p class="lead">I turn raw operational data into KPIs, dashboards and recurring reports people can trust.
+      3+ years in FMCG and EdTech; Master's in Digital Innovation &amp; Data-Driven Management at Università degli Studi di Milano.</p>
+    <div class="links">
+      <a class="primary" href="#projects">See projects</a>
+      <a href="https://github.com/Mustafa105">GitHub</a>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>SQL · Power BI · Excel · R</b><span>core toolkit</span></div>
+      <div class="fact"><b>FMCG &amp; EdTech</b><span>sales, operations and LMS data</span></div>
+      <div class="fact"><b>Work permit: Italy</b><span>based in Milan</span></div>
+      <div class="fact"><b>English C2 · Italian B1</b><span>EF SET 94/100</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="sub">Built on public data and my Master's coursework. Work from previous employers is confidential and not shown.</p>
+    <div class="grid">
+
+      <article class="card">
+        <img src="assets/retail.png" alt="Monthly revenue chart, year over year">
+        <div class="body">
+          <h3>Retail Sales KPI Analysis</h3>
+          <p>End-to-end analysis of 1.07M real B2B sales transactions: load, validate, clean, star schema, KPI views and recommendations.</p>
+          <div class="result">12 logged data-quality checks: £389k of same-day order reversals would have inflated both revenue and returns.</div>
+          <div class="tags"><span class="tag">SQL Server</span><span class="tag">Window functions</span><span class="tag">R</span><span class="tag">Power BI</span></div>
+          <a class="repo" href="https://github.com/Mustafa105/retail-sales-kpi-analysis">View repository →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="assets/excel.png" alt="Excel monthly sales report">
+        <div class="body">
+          <h3>Automated Monthly Sales Report</h3>
+          <p>One-page Excel report with month/country selectors that refreshes from SQL Server through Power Query in one click.</p>
+          <div class="result">Automated test: 24 of 24 KPI cells match SQL Server exactly.</div>
+          <div class="tags"><span class="tag">Excel</span><span class="tag">Power Query</span><span class="tag">Dynamic arrays</span><span class="tag">SQL</span></div>
+          <a class="repo" href="https://github.com/Mustafa105/excel-monthly-sales-report">View repository →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="assets/milan.png" alt="Area C weekly entries 2019-2024">
+        <div class="body">
+          <h3>Milan Area C Traffic, 2019–2024</h3>
+          <p>Has traffic into Milan's centre returned to pre-COVID levels? Comune di Milano open data, gap analysis and a calendar-adjusted regression.</p>
+          <div class="result">Working-day entries are still about 15% below 2019, and the gap has widened since 2022.</div>
+          <div class="tags"><span class="tag">R</span><span class="tag">R Markdown</span><span class="tag">Open data</span><span class="tag">Regression</span></div>
+          <a class="repo" href="https://github.com/Mustafa105/milan-area-c-traffic">View repository →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="assets/runners.png" alt="Predicted vs actual 10K time">
+        <div class="body">
+          <h3>What Drives 10K Running Time?</h3>
+          <p>Master's team hackathon, re-analysed: exploratory analysis, regression diagnostics, BIC model selection and test-set evaluation.</p>
+          <div class="result">Prediction error on new runners is 66% lower than with a naive baseline.</div>
+          <div class="tags"><span class="tag">R</span><span class="tag">Statistics</span><span class="tag">Model selection</span></div>
+          <a class="repo" href="https://github.com/Mustafa105/runners-10k-performance-analysis">View repository →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--soft);">
+  <div class="wrap two">
+    <div>
+      <h2>Experience</h2>
+      <div class="role" style="margin-top:18px"><b>Data LMS Support · University of the People</b><span>Remote (US) · 2024 – present</span></div>
+      <div class="role"><b>Data Analyst · Fridal (household products, FMCG)</b><span>Egypt · 2021 – 2024</span></div>
+      <div class="role"><b>Earlier:</b><span>HSBC Bank (CS &amp; Portfolio Management Officer) · MAJ Consulting Group (MENA Economies &amp; Markets Analyst, trainee) · Holland in AR (Marketing &amp; PR Coordinator)</span></div>
+    </div>
+    <div>
+      <h2>How I work</h2>
+      <ul class="clean" style="margin-top:18px">
+        <li><b>Validate before reporting:</b> every exclusion is logged and every total reconciles.</li>
+        <li><b>One definition per KPI,</b> shared by SQL, Excel and Power BI.</li>
+        <li><b>Automate the recurring work</b> so time goes into analysis, not copy-paste.</li>
+        <li><b>Use AI tools with review:</b> I use Claude Code to speed up building, and I check the logic and the numbers myself.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="wrap note">
+  Projects marked as AI-assisted were built with Claude Code; the framing, data-quality decisions, checks and conclusions are mine.
+  Data: UCI Online Retail II (CC BY 4.0) · Comune di Milano Open Data (CC BY 4.0) · Università degli Studi di Milano course data (not redistributed).
+</div>
+</body>
+</html>
