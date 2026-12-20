@@ -35,6 +35,12 @@
   .card .body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
   .card h3 { margin: 0 0 6px; font-size: 19px; }
   .card p { margin: 0 0 12px; color: #333; font-size: 15px; }
+  .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 28px; }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; border: 1px solid var(--line); border-radius: 10px; display: block; }
+  .shots figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; }
+  @media (max-width: 760px) { .shots { grid-template-columns: 1fr; } }
+  .card p.context { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
   .result { background: var(--accent-soft); border-radius: 8px; padding: 8px 12px; font-size: 14px; margin-bottom: 14px; }
   .tags { margin-top: auto; display: flex; flex-wrap: wrap; gap: 6px; }
   .tag { font-size: 12px; padding: 3px 9px; border-radius: 999px; background: var(--soft); color: var(--muted); border: 1px solid var(--line); }
@@ -144,7 +150,8 @@
       <article class="card">
         <img src="assets/skinova.png" alt="Skinova app start screen">
         <div class="body">
-          <h3>Skinova (L'Oréal Brandstorm 2027 concept)</h3>
+          <h3>Skinova (student team project, L'Oréal × UniMi programme)</h3>
+          <p class="context">From <i>The Map to L'Oréal Brandstorm</i>, a collaboration programme between L'Oréal and Università degli Studi di Milano for selected business and Cosmetic Industrial Science students. Mixed teams prepare a proposal for the Brandstorm 2027 challenge.</p>
           <p>A phone-first "skin passport": a short interview, a guided photo check, a routine that adapts every two weeks, and clear rules for when to see a dermatologist.</p>
           <div class="result">Works offline, photos analysed on the phone, nothing sent to a server.</div>
           <div class="tags"><span class="tag">JavaScript</span><span class="tag">PWA</span><span class="tag">On-device AI</span></div>
@@ -152,6 +159,12 @@
         </div>
       </article>
 
+    </div>
+    <div class="shots">
+      <figure><a href="assets/retail-brain-dashboard.jpg"><img src="assets/retail-brain-dashboard.jpg" alt="Retail Brain dashboard: forecast revenue, units, profit, stockout risk and stock status by category"></a>
+        <figcaption>Retail Brain: the daily dashboard with forecasts and stock status by category.</figcaption></figure>
+      <figure><a href="assets/retail-brain-review.jpg"><img src="assets/retail-brain-review.jpg" alt="Retail Brain manager review: impact before and after, with approve, reject, defer or modify"></a>
+        <figcaption>Retail Brain: the manager reviews a suggestion's impact and approves, rejects, defers or changes it.</figcaption></figure>
     </div>
   </div>
 </section>
